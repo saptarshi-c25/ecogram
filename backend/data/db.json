@@ -1,0 +1,572 @@
+{
+  "teacherModeration": false,
+  "townStats": {
+    "ecoPoints": 340,
+    "missionsCompleted": 14,
+    "wrappersCleared": 142,
+    "treesPlanted": 11,
+    "activeSchools": 6
+  },
+  "stories": [
+    {
+      "id": "st-japan",
+      "label": "Japan",
+      "badge": "\ud83c\uddef\ud83c\uddf5",
+      "ringColor": "#10b981",
+      "title": "Japan's O-Soji School Culture",
+      "subtitle": "15 Minutes of Daily Pride",
+      "location": "Tokyo & Across Japan",
+      "slides": [
+        {
+          "headline": "No Janitors Needed in Classrooms!",
+          "text": "Every afternoon, Japanese schoolchildren spend 15 minutes sweeping classrooms, wiping desks, and tidying hallways together with their teachers.",
+          "bg": "linear-gradient(135deg, #0f3d2e, #10b981)",
+          "emoji": "\ud83e\uddf9\ud83c\udfeb"
+        },
+        {
+          "headline": "Why It Works So Well",
+          "text": "When kids clean their own space, they stop littering it. Cleanliness becomes a badge of respect for friends and neighbors, not a chore.",
+          "bg": "linear-gradient(135deg, #065f46, #0d9488)",
+          "emoji": "\ud83e\udd1d\u2728"
+        },
+        {
+          "headline": "Your Kolkata Challenge",
+          "text": "Try a 5-minute 'Desk & Bench Reset' with your classmates before the last bell rings today!",
+          "bg": "linear-gradient(135deg, #047857, #f59e0b)",
+          "emoji": "\ud83c\udf92\ud83c\udf1f"
+        }
+      ]
+    },
+    {
+      "id": "st-indore",
+      "label": "Indore",
+      "badge": "\ud83c\uddee\ud83c\uddf3",
+      "ringColor": "#f59e0b",
+      "title": "Indore: India's Cleanest City",
+      "subtitle": "How Citizens Changed Everything",
+      "location": "Madhya Pradesh, India",
+      "slides": [
+        {
+          "headline": "From Dusty Streets to #1 in India",
+          "text": "Indore won India's cleanest city title repeatedly because families and school kids teamed up to sort wet and dry waste every single morning.",
+          "bg": "linear-gradient(135deg, #b45309, #f59e0b)",
+          "emoji": "\ud83c\udfc6\ud83c\uddee\ud83c\uddf3"
+        },
+        {
+          "headline": "Student Eco-Clubs Led the Way",
+          "text": "School kids reminded their own parents to carry cloth bags and separate kitchen peels from plastic wrappers. Kids changed adult habits!",
+          "bg": "linear-gradient(135deg, #0f3d2e, #0d9488)",
+          "emoji": "\u267b\ufe0f\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67"
+        }
+      ]
+    },
+    {
+      "id": "st-rwanda",
+      "label": "Rwanda",
+      "badge": "\ud83c\uddf7\ud83c\uddfc",
+      "ringColor": "#0d9488",
+      "title": "Rwanda's Umuganda Day",
+      "subtitle": "One Saturday That Keeps a Nation Green",
+      "location": "Kigali, Rwanda",
+      "slides": [
+        {
+          "headline": "Community Cleanup Every Month",
+          "text": "On the last Saturday of every month, families across Rwanda step outside to sweep streets, plant saplings, and clear drains together.",
+          "bg": "linear-gradient(135deg, #115e59, #14b8a6)",
+          "emoji": "\ud83c\udf33\ud83c\udf0d"
+        },
+        {
+          "headline": "No Single-Use Plastic Bags",
+          "text": "Rwanda banned thin plastic bags years ago, turning Kigali into one of the cleanest capital cities on Earth.",
+          "bg": "linear-gradient(135deg, #0f3d2e, #10b981)",
+          "emoji": "\ud83d\udecd\ufe0f\ud83d\udeab"
+        }
+      ]
+    },
+    {
+      "id": "st-versova",
+      "label": "Mumbai",
+      "badge": "\ud83c\udf0a",
+      "ringColor": "#3b82f6",
+      "title": "Afroz Shah's Versova Beach",
+      "subtitle": "One Person Sparked a Movement",
+      "location": "Mumbai, India",
+      "slides": [
+        {
+          "headline": "Started With Just Two Hands",
+          "text": "Afroz Shah saw Versova Beach buried under plastic. Instead of complaining, he picked up trash himself every weekend until thousands of students joined him.",
+          "bg": "linear-gradient(135deg, #1d4ed8, #06b6d4)",
+          "emoji": "\ud83c\udfd6\ufe0f\ud83d\udc22"
+        },
+        {
+          "headline": "Turtles Returned!",
+          "text": "After clearing millions of kilograms of plastic, Olive Ridley sea turtles returned to nest on the clean sand after 20 years.",
+          "bg": "linear-gradient(135deg, #0f766e, #10b981)",
+          "emoji": "\ud83d\udc22\ud83d\udc9a"
+        }
+      ]
+    },
+    {
+      "id": "st-kolkata",
+      "label": "Kolkata",
+      "badge": "\ud83c\udfd9\ufe0f",
+      "ringColor": "#8b5cf6",
+      "title": "City of Joy Eco-Kids",
+      "subtitle": "Clean Paras, Happy Parks",
+      "location": "Salt Lake & North Kolkata",
+      "slides": [
+        {
+          "headline": "Our Para, Our Pride",
+          "text": "From Salt Lake parks to school gates in Baranagar, small student teams are turning litter corners into green spots one mission at a time.",
+          "bg": "linear-gradient(135deg, #4c1d95, #10b981)",
+          "emoji": "\ud83c\udf3f\ud83c\udfd9\ufe0f"
+        }
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "post-1",
+      "type": "before_after",
+      "author": "GreenClass5B_SaltLake",
+      "avatar": "\ud83c\udf3f",
+      "school": "Salt Lake Model School, Kolkata",
+      "missionTag": "Schoolyard Sweep",
+      "timeAgo": "1h ago",
+      "caption": "Cleared 18 snack wrappers and plastic bottles near our school gate in just 10 minutes after recess! Drag the slider to see the real transformation.",
+      "sceneTheme": "schoolyard",
+      "beforeImage": "https://images.unsplash.com/photo-1611284446314-60a58ac0deb9?auto=format&fit=crop&w=800&q=80",
+      "afterImage": "https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=800&q=80",
+      "reactions": {
+        "ecoHero": 28,
+        "cleanSweep": 21,
+        "greenStar": 16,
+        "inspiring": 14
+      }
+    },
+    {
+      "id": "post-2",
+      "type": "carousel",
+      "author": "EcoGram_Guides",
+      "avatar": "\ud83d\udcd8",
+      "school": "Practical Cleanliness Options",
+      "missionTag": "How-To Guide",
+      "timeAgo": "2h ago",
+      "caption": "Swipe through 3 easy cleanliness habits any student can start at home today \u2014 no fancy tools needed!",
+      "slides": [
+        {
+          "step": "Option 1 of 3",
+          "title": "The 2-Bin Rule at Home",
+          "body": "Keep a Green Bin for fruit peels, leftover food & leaves (Wet Waste) and a Blue Bin for paper, plastic wrappers & cardboard (Dry Waste).",
+          "tip": "Pro Tip: Rinse milk packets once so they don't smell!",
+          "accent": "#10b981",
+          "emoji": "\ud83d\udfe2\ud83d\udd35"
+        },
+        {
+          "step": "Option 2 of 3",
+          "title": "Make a DIY Balcony Compost Jar",
+          "body": "Layer dry leaves, kitchen veggie peels, and a spoon of soil inside an old bucket with tiny air holes. In 4 weeks, it becomes rich plant food!",
+          "tip": "Pro Tip: Stir it once a week with a stick.",
+          "accent": "#f59e0b",
+          "emoji": "\ud83e\udeb4\ud83e\udeb1"
+        },
+        {
+          "step": "Option 3 of 3",
+          "title": "Zero-Litter Tiffin & Pocket Rule",
+          "body": "Carry a reusable steel tiffin box and water bottle. If there is no dustbin nearby, keep your wrapper in your schoolbag side-pocket until you find one.",
+          "tip": "Pro Tip: Just like Japan's students do every day!",
+          "accent": "#0d9488",
+          "emoji": "\ud83c\udf71\ud83d\udca7"
+        }
+      ],
+      "reactions": {
+        "ecoHero": 45,
+        "cleanSweep": 22,
+        "greenStar": 34,
+        "inspiring": 29
+      }
+    },
+    {
+      "id": "post-3",
+      "type": "before_after",
+      "author": "EcoClub_Baranagar",
+      "avatar": "\ud83c\udf31",
+      "school": "Baranagar Youth Green Club",
+      "missionTag": "Para Park Rescue",
+      "timeAgo": "4h ago",
+      "caption": "Sunday morning park cleanup! We picked up scattered plastic around the benches and turned our neighborhood park green again.",
+      "sceneTheme": "park",
+      "beforeImage": "https://images.unsplash.com/photo-1605600659908-0ef719419d41?auto=format&fit=crop&w=800&q=80",
+      "afterImage": "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?auto=format&fit=crop&w=800&q=80",
+      "reactions": {
+        "ecoHero": 39,
+        "cleanSweep": 31,
+        "greenStar": 24,
+        "inspiring": 19
+      }
+    },
+    {
+      "id": "post-4",
+      "type": "before_after",
+      "author": "TokyoEcoKids_Inspo",
+      "avatar": "\ud83c\uddef\ud83c\uddf5",
+      "school": "Inspired by Japan's O-Soji",
+      "missionTag": "Classroom O-Soji",
+      "timeAgo": "6h ago",
+      "caption": "Tried the Japanese 5-minute classroom reset before the final bell! Every bench wiped, chalk dust cleared, and paper scraps in the dry bin.",
+      "sceneTheme": "classroom",
+      "beforeImage": "https://images.unsplash.com/photo-1584697964358-3e14ca57658b?auto=format&fit=crop&w=800&q=80",
+      "afterImage": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=800&q=80",
+      "reactions": {
+        "ecoHero": 52,
+        "cleanSweep": 44,
+        "greenStar": 30,
+        "inspiring": 38
+      }
+    },
+    {
+      "id": "post-5",
+      "type": "before_after",
+      "author": "IndoreGreenSquad",
+      "avatar": "\u267b\ufe0f",
+      "school": "Indore Student Eco-Brigade",
+      "missionTag": "2-Bin Home Sorting",
+      "timeAgo": "8h ago",
+      "caption": "Switched from one mixed dustbin to color-coded recycling bins at home. Now zero recyclables end up mixed with kitchen peels!",
+      "sceneTheme": "schoolyard",
+      "beforeImage": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=800&q=80",
+      "afterImage": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80",
+      "reactions": {
+        "ecoHero": 41,
+        "cleanSweep": 26,
+        "greenStar": 33,
+        "inspiring": 25
+      }
+    },
+    {
+      "id": "post-6",
+      "type": "before_after",
+      "author": "VersovaYouthClean",
+      "avatar": "\ud83c\udf0a",
+      "school": "Coastal Cleanup Champions",
+      "missionTag": "Waterfront Cleanup",
+      "timeAgo": "12h ago",
+      "caption": "Inspired by Afroz Shah's Versova Beach revival! Our weekend team cleared plastic bottles from the shoreline so marine life stays safe.",
+      "sceneTheme": "park",
+      "beforeImage": "https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?auto=format&fit=crop&w=800&q=80",
+      "afterImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+      "reactions": {
+        "ecoHero": 64,
+        "cleanSweep": 49,
+        "greenStar": 41,
+        "inspiring": 53
+      }
+    },
+    {
+      "id": "post-7",
+      "type": "before_after",
+      "author": "SaltLake_TreeWarriors",
+      "avatar": "\ud83c\udf33",
+      "school": "Sector-V Green Campus",
+      "missionTag": "Sapling Plantation",
+      "timeAgo": "1d ago",
+      "caption": "Turned a dry, dusty corner outside our school boundary into a mini green garden with 12 native saplings!",
+      "sceneTheme": "park",
+      "beforeImage": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80",
+      "afterImage": "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80",
+      "reactions": {
+        "ecoHero": 47,
+        "cleanSweep": 19,
+        "greenStar": 51,
+        "inspiring": 36
+      }
+    },
+    {
+      "id": "post-8",
+      "type": "carousel",
+      "author": "EcoGram_Science",
+      "avatar": "\ud83d\udd2c",
+      "school": "Decomposition Facts for Kids",
+      "missionTag": "Eco-Facts",
+      "timeAgo": "1d ago",
+      "caption": "Ever wondered what happens to trash after you drop it? Swipe to see how long everyday items stay on Earth!",
+      "slides": [
+        {
+          "step": "Fact 1 of 3",
+          "title": "Banana Peel: 2 to 5 Weeks",
+          "body": "Fruit and vegetable scraps break down fast and turn into rich food for plants when put in a green wet-waste bin.",
+          "tip": "Always put peels in the Green Bin or compost!",
+          "accent": "#16a34a",
+          "emoji": "\ud83c\udf4c\ud83c\udf31"
+        },
+        {
+          "step": "Fact 2 of 3",
+          "title": "Plastic Bottle: 450 Years!",
+          "body": "A single plastic water bottle tossed on the street will still be sitting there for your great-great-great-grandchildren unless recycled.",
+          "tip": "Carry a reusable steel bottle to school!",
+          "accent": "#2563eb",
+          "emoji": "\ud83e\uddf4\u23f3"
+        },
+        {
+          "step": "Fact 3 of 3",
+          "title": "Old Battery: Toxic Forever",
+          "body": "Batteries don't just sit there \u2014 they leak heavy metals into soil and drinking water. They need special E-Waste drop boxes.",
+          "tip": "Collect old batteries in a separate box at home.",
+          "accent": "#dc2626",
+          "emoji": "\ud83d\udd0b\u26a0\ufe0f"
+        }
+      ],
+      "reactions": {
+        "ecoHero": 38,
+        "cleanSweep": 14,
+        "greenStar": 29,
+        "inspiring": 44
+      }
+    },
+    {
+      "id": "post-9",
+      "type": "before_after",
+      "author": "NewTown_ZeroWaste",
+      "avatar": "\ud83e\udeb4",
+      "school": "New Town Eco-Learners, Kolkata",
+      "missionTag": "DIY Compost Jar",
+      "timeAgo": "2d ago",
+      "caption": "4 weeks ago we started layering fruit peels and dry leaves in our balcony pot. Today it turned into dark, healthy compost for our marigold plants!",
+      "sceneTheme": "park",
+      "beforeImage": "https://images.unsplash.com/photo-1589923188900-85dae523342b?auto=format&fit=crop&w=800&q=80",
+      "afterImage": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=80",
+      "reactions": {
+        "ecoHero": 33,
+        "cleanSweep": 17,
+        "greenStar": 42,
+        "inspiring": 31
+      }
+    },
+    {
+      "id": "post-10",
+      "type": "before_after",
+      "author": "Kigali_UmugandaYouth",
+      "avatar": "\ud83c\uddf7\ud83c\uddfc",
+      "school": "Global Inspiration: Rwanda",
+      "missionTag": "Community Sweep",
+      "timeAgo": "3d ago",
+      "caption": "Every last Saturday, families and kids in Rwanda unite for Umuganda Day to sweep streets and plant trees. Imagine if every Kolkata para did this once a month!",
+      "sceneTheme": "schoolyard",
+      "beforeImage": "https://images.unsplash.com/photo-1530587191325-3db32d826c18?auto=format&fit=crop&w=800&q=80",
+      "afterImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80",
+      "reactions": {
+        "ecoHero": 58,
+        "cleanSweep": 41,
+        "greenStar": 37,
+        "inspiring": 61
+      }
+    }
+  ],
+  "pendingPosts": [
+    {
+      "id": "pending-1",
+      "type": "before_after",
+      "author": "Aarav_Class6A",
+      "avatar": "\ud83c\udf1f",
+      "school": "Sector-V Public School, Kolkata",
+      "missionTag": "Desk & Shelf Tidy",
+      "timeAgo": "Just now",
+      "caption": "Organized my study corner and set up a small cardboard box for scrap paper recycling!",
+      "sceneTheme": "classroom",
+      "beforeImage": "https://images.unsplash.com/photo-1584697964358-3e14ca57658b?auto=format&fit=crop&w=800&q=80",
+      "afterImage": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=800&q=80",
+      "reactions": {
+        "ecoHero": 0,
+        "cleanSweep": 0,
+        "greenStar": 0,
+        "inspiring": 0
+      }
+    }
+  ],
+  "missions": [
+    {
+      "id": "m-1",
+      "title": "3-Day Wet & Dry Waste Sort",
+      "desc": "Label two bins at home (Green = Wet, Blue = Dry) and sort kitchen waste for 3 days straight.",
+      "points": 50,
+      "badge": "Bin Master",
+      "emoji": "\u267b\ufe0f",
+      "completed": true
+    },
+    {
+      "id": "m-2",
+      "title": "5-Wrapper Schoolyard Sweep",
+      "desc": "Pick up 5 stray wrappers around your school gate or playground and drop them in the dry bin.",
+      "points": 40,
+      "badge": "Clean Sweeper",
+      "emoji": "\ud83e\uddf9",
+      "completed": false
+    },
+    {
+      "id": "m-3",
+      "title": "DIY Compost Jar Challenge",
+      "desc": "Turn fruit peels and dry leaves into plant compost inside a reused jar or bucket.",
+      "points": 70,
+      "badge": "Soil Scientist",
+      "emoji": "\ud83e\udeb4",
+      "completed": false
+    },
+    {
+      "id": "m-4",
+      "title": "Japan O-Soji 5-Min Classroom Reset",
+      "desc": "Team up with 3 friends to tidy benches, chalk dust, and paper scraps before leaving school.",
+      "points": 60,
+      "badge": "Civic Leader",
+      "emoji": "\ud83c\udfeb",
+      "completed": false
+    }
+  ],
+  "gameItems": [
+    {
+      "id": "g-1",
+      "name": "Banana Peel",
+      "emoji": "\ud83c\udf4c",
+      "correctBin": "wet",
+      "fact": "A banana peel decomposes naturally in just 2\u20135 weeks and makes great compost!"
+    },
+    {
+      "id": "g-2",
+      "name": "Plastic Chip Packet",
+      "emoji": "\ud83c\udf5f",
+      "correctBin": "dry",
+      "fact": "Multi-layer chip packets can take 80+ years in a landfill. Keep them clean and dry for recycling/eco-bricks!"
+    },
+    {
+      "id": "g-3",
+      "name": "Old AA Battery",
+      "emoji": "\ud83d\udd0b",
+      "correctBin": "ewaste",
+      "fact": "Batteries contain toxic metals that leak into soil and water\u2014never throw them in normal wet or dry bins!"
+    },
+    {
+      "id": "g-4",
+      "name": "Crushed Plastic Bottle",
+      "emoji": "\ud83e\uddf4",
+      "correctBin": "dry",
+      "fact": "A PET plastic bottle takes up to 450 years to break down, but recycling it saves huge energy!"
+    },
+    {
+      "id": "g-5",
+      "name": "Leftover Apple Core",
+      "emoji": "\ud83c\udf4e",
+      "correctBin": "wet",
+      "fact": "Fruit scraps break down in about 2 months and return nutrients back to the soil."
+    },
+    {
+      "id": "g-6",
+      "name": "Broken Earphones",
+      "emoji": "\ud83c\udfa7",
+      "correctBin": "ewaste",
+      "fact": "Wires and tiny speakers belong in E-Waste collection boxes so copper and plastics can be safely recovered."
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-1",
+      "author": "TokyoEcoKids",
+      "avatar": "\ud83c\uddef\ud83c\uddf5",
+      "school": "Japan O-Soji Spotlight",
+      "tag": "Global Habit",
+      "duration": "0:30",
+      "title": "Why Japanese Schools Have No Janitors",
+      "caption": "Every day for 15 minutes, students sweep floors, wipe desks, and tidy hallways together. When kids care for their own space, littering disappears!",
+      "takeaway": "Try a 5-minute desk & bench reset with friends before the last bell.",
+      "image": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=900&q=80",
+      "accent": "#10b981",
+      "reactions": {
+        "ecoHero": 142,
+        "cleanSweep": 89
+      }
+    },
+    {
+      "id": "short-2",
+      "author": "EcoGram_Science",
+      "avatar": "\ud83e\uddf4",
+      "school": "30-Second Eco Fact",
+      "tag": "Plastic Truth",
+      "duration": "0:25",
+      "title": "450 Years for ONE Plastic Bottle!",
+      "caption": "A plastic bottle you use for 5 minutes stays on Earth for 450 years. Switching to a reusable steel water bottle at school saves over 200 bottles a year!",
+      "takeaway": "Bring a steel bottle & cloth bag every single day.",
+      "image": "https://images.unsplash.com/photo-1611284446314-60a58ac0deb9?auto=format&fit=crop&w=900&q=80",
+      "accent": "#3b82f6",
+      "reactions": {
+        "ecoHero": 215,
+        "cleanSweep": 134
+      }
+    },
+    {
+      "id": "short-3",
+      "author": "IndoreYouthClub",
+      "avatar": "\ud83c\uddee\ud83c\uddf3",
+      "school": "India's Cleanest City",
+      "tag": "Indian Success",
+      "duration": "0:35",
+      "title": "How School Kids Helped Indore Win #1",
+      "caption": "Indore didn't transform overnight. Kids became 'Swachhata Monitors' at home, reminding parents to separate wet kitchen peels from dry plastic every morning.",
+      "takeaway": "Green Bin = Wet Waste | Blue Bin = Dry Recyclables.",
+      "image": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=900&q=80",
+      "accent": "#f59e0b",
+      "reactions": {
+        "ecoHero": 188,
+        "cleanSweep": 102
+      }
+    },
+    {
+      "id": "short-4",
+      "author": "VersovaTurtles",
+      "avatar": "\ud83d\udc22",
+      "school": "Mumbai Coastal Revival",
+      "tag": "Inspiring Story",
+      "duration": "0:40",
+      "title": "Turtles Returned After 20 Years!",
+      "caption": "Afroz Shah started picking up beach plastic with his bare hands. Thousands of students joined him, clearing millions of kilos of waste until sea turtles returned to nest!",
+      "takeaway": "One person starting small can spark a whole city.",
+      "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
+      "accent": "#0d9488",
+      "reactions": {
+        "ecoHero": 310,
+        "cleanSweep": 176
+      }
+    },
+    {
+      "id": "short-5",
+      "author": "BalconyCompost_Kol",
+      "avatar": "\ud83e\udeb4",
+      "school": "DIY Home Option",
+      "tag": "DIY Guide",
+      "duration": "0:30",
+      "title": "Turn Banana Peels Into Plant Magic",
+      "caption": "Don't mix fruit peels with plastic! Layer veggie scraps, dry leaves, and a scoop of soil in a small pot. In 4 weeks, nature turns trash into rich compost!",
+      "takeaway": "Start a tiny balcony compost jar this weekend.",
+      "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80",
+      "accent": "#16a34a",
+      "reactions": {
+        "ecoHero": 129,
+        "cleanSweep": 74
+      }
+    },
+    {
+      "id": "short-6",
+      "author": "KigaliGreenYouth",
+      "avatar": "\ud83c\uddf7\ud83c\uddfc",
+      "school": "Rwanda Umuganda Day",
+      "tag": "World Model",
+      "duration": "0:30",
+      "title": "One Saturday That Keeps a Country Clean",
+      "caption": "Every last Saturday of the month, families and kids in Rwanda step outside together to sweep lanes, clear drains, and plant trees \u2014 making Kigali spotless!",
+      "takeaway": "Organize a 20-minute Sunday para cleanup with neighbors.",
+      "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80",
+      "accent": "#8b5cf6",
+      "reactions": {
+        "ecoHero": 167,
+        "cleanSweep": 95
+      }
+    }
+  ]
+}
